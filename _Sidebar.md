@@ -1,4 +1,21 @@
 ## Benchmark
 
-* AES
-* CBC
+* **[AES]()**
+* **[CBC]()**
+* **[CFB]()**
+* **[CTR]()**
+* **[ChaCha20]()**
+* **[ChaCha20Original]()**
+* **[ChaCha20Poly1305]()**
+* **[GCM]()**
+* **[GHash]()**
+* **[MD5]()**
+* **[RC4]()**
+* **[SHA1]()**
+* **[SM3]()**
+* **[SM4]()**
+* **[Salsa20]()**
+* **[SodiumIncrement]()**
+* **[XChaCha20]()**
+* **[XChaCha20Poly1305]()**
+* **[XSalsa20]()**
