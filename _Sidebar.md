@@ -12,6 +12,7 @@
 * **[GCM](https://github.com/HMBSbige/CryptoBase/wiki/GCMBenchmark)**
 * **[GHash](https://github.com/HMBSbige/CryptoBase/wiki/GHashBenchmark)**
 * **[MD5](https://github.com/HMBSbige/CryptoBase/wiki/MD5Benchmark)**
+* **[Poly1305](https://github.com/HMBSbige/CryptoBase/wiki/Poly1305Benchmark)**
 * **[RC4](https://github.com/HMBSbige/CryptoBase/wiki/RC4Benchmark)**
 * **[Salsa20](https://github.com/HMBSbige/CryptoBase/wiki/Salsa20Benchmark)**
 * **[SHA1](https://github.com/HMBSbige/CryptoBase/wiki/SHA1Benchmark)**
