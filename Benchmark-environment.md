@@ -6,4 +6,4 @@ AMD Ryzen 9 3900X, 1 CPU, 24 logical and 12 physical cores
   DefaultJob : .NET Core 5.0.3 (CoreCLR 5.0.321.7212, CoreFX 5.0.321.7212), X64 RyuJIT
 ```
 
-Version: 1.0.5
+Version: 1.1.0
