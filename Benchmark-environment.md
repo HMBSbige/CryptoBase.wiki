@@ -1,29 +1,29 @@
 ```
 BenchmarkDotNet=v0.12.1, OS=Windows 10.0.19042
 AMD Ryzen 9 3900X, 1 CPU, 24 logical and 12 physical cores
-.NET Core SDK=5.0.103
+.NET Core SDK=5.0.200
   [Host]     : .NET Core 5.0.3 (CoreCLR 5.0.321.7212, CoreFX 5.0.321.7212), X64 RyuJIT
   DefaultJob : .NET Core 5.0.3 (CoreCLR 5.0.321.7212, CoreFX 5.0.321.7212), X64 RyuJIT
 ```
 
-Version: 1.1.0
+Version: 1.2.0
 
 ```
-tart CryptoBase.SpeedTest...
-OS Version: Unix 5.8.0.44
+Start CryptoBase.SpeedTest...
+OS Version: Microsoft Windows NT 10.0.19042.0
 .NET Version: 5.0.3
-Testing AesCtr: 1012.10 MB/s
-Testing Sm4Ctr: 285.37 MB/s
-Testing AesCfb: 789.35 MB/s
-Testing Sm4Cfb: 83.30 MB/s
-Testing RC4: 195.69 MB/s
-Testing ChaCha20: 1384.53 MB/s
-Testing ChaCha20Original: 1367.28 MB/s
-Testing XChaCha20: 1378.65 MB/s
-Testing Salsa20: 694.13 MB/s
-Testing XSalsa20: 681.57 MB/s
-Testing AES-GCM: 4604.33 MB/s
-Testing SM4-GCM: 237.40 MB/s
-Testing ChaCha20Poly1305: 939.26 MB/s
-Testing XChaCha20Poly1305: 931.34 MB/s
+Testing AesCtr: 972.15 MB/s
+Testing Sm4Ctr: 290.88 MB/s
+Testing AesCfb: 791.49 MB/s
+Testing Sm4Cfb: 86.75 MB/s
+Testing RC4: 153.79 MB/s
+Testing ChaCha20: 1247.39 MB/s
+Testing ChaCha20Original: 1401.48 MB/s
+Testing XChaCha20: 1409.62 MB/s
+Testing Salsa20: 700.79 MB/s
+Testing XSalsa20: 668.18 MB/s
+Testing AES-GCM: 3956.84 MB/s
+Testing SM4-GCM: 252.14 MB/s
+Testing ChaCha20Poly1305: 952.42 MB/s
+Testing XChaCha20Poly1305: 948.53 MB/s
 ```
