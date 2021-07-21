@@ -27,12 +27,12 @@ BlockSize|Block size of the digest
 ## Methods
 Method|Description
 -|-
-`void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update final data, get the hash value and reset the status
-`void Update(ReadOnlySpan<byte>)`|Update the data
+`void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update the status, get the hash value and reset the status
+`void Update(ReadOnlySpan<byte>)`|Update the status
 `void GetHash(Span<byte>)`|Get the hash value
-`void Update(Stream)`|Update the data
-`void UpdateFinal(Stream, Span<byte>)`|Update final data, get the hash value and reset the status
-`Task UpdateAsync(Stream, CancellationToken);`|Update the data
-`Task UpdateFinalAsync(Stream, Memory<byte>, CancellationToken);`|Update final data, get the hash value and reset the status
+`void Update(Stream)`|Update the status
+`void UpdateFinal(Stream, Span<byte>)`|Update final status, get the hash value and reset the status
+`Task UpdateAsync(Stream, CancellationToken);`|Update the status
+`Task UpdateFinalAsync(Stream, Memory<byte>, CancellationToken);`|Update final status, get the hash value and reset the status
 `void Reset()`|Reset the digest status
 `void Dispose()`|Releases the resources
