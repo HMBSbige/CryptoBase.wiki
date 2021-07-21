@@ -5,3 +5,4 @@
 * **[Hex](https://github.com/HMBSbige/CryptoBase/wiki/Hex)**
 
 ## [Digests](https://github.com/HMBSbige/CryptoBase/wiki/Digests)
+## [Macs](https://github.com/HMBSbige/CryptoBase/wiki/Macs)
