@@ -10,7 +10,7 @@ Property|Description
 -|-
 Name|Name of the crypto
 
-# Methods
+## Methods
 Method|Description
 -|-
 `void Update(ReadOnlySpan<byte>, Span<byte>)`|Encrypt or decrypt the data
