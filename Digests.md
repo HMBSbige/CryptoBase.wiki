@@ -1,6 +1,6 @@
 ## Create 
 ```csharp
-using IHash hash = DigestUtils.Create(DigestType type);
+Hash hasher = DigestUtils.Create(DigestType type);
 ```
 Supported:
 ```csharp
@@ -14,3 +14,23 @@ public enum DigestType
 	Sha512
 }
 ```
+
+## Properties
+Property|Description
+-|-
+Name|Name of the digest
+Length|Output length of the digest
+BlockSize|Block size of the digest
+
+## Methods
+Method|Description
+-|-
+`void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update final data, get the hash value and reset the status
+`void Update(ReadOnlySpan<byte>)`|Update the data
+`void GetHash(Span<byte>)`|Get the hash value
+`void Update(Stream)`|Update the data
+`void UpdateFinal(Stream, Span<byte>)`|Update final data, get the hash value and reset the status
+`Task UpdateAsync(Stream, CancellationToken);`|Update the data
+`Task UpdateFinalAsync(Stream, Memory<byte>, CancellationToken);`|Update final data, get the hash value and reset the status
+`void Reset()`|Reset the digest status
+`void Dispose()`|Releases the resources
