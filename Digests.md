@@ -2,6 +2,8 @@
 ```csharp
 Hash hasher = DigestUtils.Create(DigestType type);
 ```
+
+## DigestType
 Supported:
 ```csharp
 public enum DigestType
