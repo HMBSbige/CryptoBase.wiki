@@ -1,4 +1,4 @@
 ## **[Home](https://github.com/HMBSbige/CryptoBase/wiki)**
-## DataFormatExtensions
+## Data format extensions
 * **[Base32](https://github.com/HMBSbige/CryptoBase/wiki/Base32)**
 * **[Hex](https://github.com/HMBSbige/CryptoBase/wiki/Hex)**
