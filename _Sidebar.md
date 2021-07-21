@@ -9,4 +9,4 @@
 ## [Macs](https://github.com/HMBSbige/CryptoBase/wiki/Macs)
 
 ## Symmetric crypto
-* **[Stream crypto](https://github.com/HMBSbige/CryptoBase/wiki/Stream-crypto)**
+* **[Stream](https://github.com/HMBSbige/CryptoBase/wiki/Stream-crypto)**
