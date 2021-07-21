@@ -1,9 +1,9 @@
 ## Create
 ```csharp
-IAEADCrypto crypto = AEADCryptoCreate.AesGcm(ReadOnlySpan<byte> key)
-IAEADCrypto crypto = AEADCryptoCreate.Sm4Gcm(ReadOnlySpan<byte> key)
-IAEADCrypto crypto = AEADCryptoCreate.ChaCha20Poly1305(ReadOnlySpan<byte> key)
-IAEADCrypto crypto = AEADCryptoCreate.XChaCha20Poly1305(ReadOnlySpan<byte> key)
+IAEADCrypto crypto = AEADCryptoCreate.AesGcm(ReadOnlySpan<byte> key);
+IAEADCrypto crypto = AEADCryptoCreate.Sm4Gcm(ReadOnlySpan<byte> key);
+IAEADCrypto crypto = AEADCryptoCreate.ChaCha20Poly1305(ReadOnlySpan<byte> key);
+IAEADCrypto crypto = AEADCryptoCreate.XChaCha20Poly1305(ReadOnlySpan<byte> key);
 ```
 
 ## Properties
