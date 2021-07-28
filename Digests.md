@@ -29,8 +29,8 @@ BlockSize|Block size of the digest
 ## Methods
 Method|Description
 -|-
-`void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update the status, get the hash value and reset the status
-`void Update(ReadOnlySpan<byte>)`|Update the status
+`void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update the state, get the hash value and reset the state
+`void Update(ReadOnlySpan<byte>)`|Update the state
 `void GetHash(Span<byte>)`|Get the hash value
-`void Reset()`|Reset the digest status
+`void Reset()`|Reset the digest state
 `void Dispose()`|Releases the resources
