@@ -23,7 +23,7 @@ Length|Output length of the MAC
 ## Methods
 Method|Description
 -|-
-`void Update(ReadOnlySpan<byte>)`|Update the status
-`void GetMac(Span<byte>)`|Get the hash value and reset the status
-`void Reset()`|Reset the status
+`void Update(ReadOnlySpan<byte>)`|Update the state
+`void GetMac(Span<byte>)`|Get the hash value and reset the state
+`void Reset()`|Reset the state
 `void Dispose()`|Releases the resources
