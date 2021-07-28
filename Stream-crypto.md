@@ -14,5 +14,5 @@ Name|Name of the crypto
 Method|Description
 -|-
 `void Update(ReadOnlySpan<byte>, Span<byte>)`|Encrypt or decrypt the data
-`void Reset()`|Reset the status
+`void Reset()`|Reset the state
 `void Dispose()`|Releases the resources
