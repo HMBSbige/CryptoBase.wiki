@@ -1,6 +1,6 @@
 ## Create 
 ```csharp
-Hash hasher = DigestUtils.Create(DigestType type);
+IHash hasher = DigestUtils.Create(DigestType type);
 ```
 
 ## DigestType
