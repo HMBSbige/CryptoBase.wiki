@@ -8,6 +8,9 @@
 
 ## [Macs](https://github.com/HMBSbige/CryptoBase/wiki/Macs)
 
+## KDF
+* **[HKDF](https://github.com/HMBSbige/CryptoBase/wiki/HKDF)**
+
 ## Symmetric crypto
 * **[Stream](https://github.com/HMBSbige/CryptoBase/wiki/Stream-crypto)**
 * **[Block](https://github.com/HMBSbige/CryptoBase/wiki/Block-crypto)**
