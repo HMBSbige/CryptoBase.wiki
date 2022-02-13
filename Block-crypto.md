@@ -21,6 +21,5 @@ Method|Description
 -|-
 `void Encrypt(ReadOnlySpan<byte>, Span<byte>)`|Encrypt a block of the data
 `void Decrypt(ReadOnlySpan<byte>, Span<byte>)`|Decrypt a block of the data
-`void Encrypt4(ReadOnlySpan<byte>, Span<byte>)`|Encrypt four block of the data
 `void Reset()`|Reset the state
 `void Dispose()`|Releases the resources
