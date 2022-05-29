@@ -32,6 +32,6 @@ Method|Description
 -|-
 `void UpdateFinal(ReadOnlySpan<byte>, Span<byte>)`|Update the state, get the hash value and reset the state
 `void Update(ReadOnlySpan<byte>)`|Update the state
-`void GetHash(Span<byte>)`|Get the hash value
+`void GetHash(Span<byte>)`|Get the hash value and reset the state
 `void Reset()`|Reset the digest state
 `void Dispose()`|Releases the resources
