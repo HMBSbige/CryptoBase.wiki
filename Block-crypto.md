@@ -12,7 +12,7 @@ IBlockCrypto cbc = new CBCBlockMode(ecb, ReadOnlySpan<byte> iv); //CBC
 
 ### AES-XTS
 ```cs
-IBlockCrypto aes-xts = BlockCryptoModeCreate.AesXts(ReadOnlySpan<byte> key1, ReadOnlySpan<byte> key2, ReadOnlySpan<byte> iv)
+IBlockCrypto aes-xts = AESUtils.CreateXts(ReadOnlySpan<byte> key1, ReadOnlySpan<byte> key2, ReadOnlySpan<byte> iv)
 ```
 
 ## Properties
