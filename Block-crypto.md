@@ -10,11 +10,6 @@ IBlockCrypto ecb = new SM4Crypto(ReadOnlySpan<byte> key); //ECB
 IBlockCrypto cbc = new CBCBlockMode(ecb, ReadOnlySpan<byte> iv); //CBC
 ```
 
-### AES-XTS
-```cs
-IBlockCrypto aes-xts = AESUtils.CreateXts(ReadOnlySpan<byte> key1, ReadOnlySpan<byte> key2, ReadOnlySpan<byte> iv)
-```
-
 ## Properties
 Property|Description
 -|-
