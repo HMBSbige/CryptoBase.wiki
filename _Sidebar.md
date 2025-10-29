@@ -15,4 +15,5 @@
 * **[Stream](Stream-crypto)**
 * **[Block](Block-crypto)**
   * [IBlockModeOneShot](IBlockModeOneShot)
+    * [XTS](XTS)
 * **[AEAD](AEAD-crypto)**
