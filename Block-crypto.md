@@ -17,6 +17,6 @@ BlockSize|Block size of the crypto
 ## Methods
 Method|Description
 -|-
-`void Encrypt(ReadOnlySpan<byte>, Span<byte>)`|Encrypt data
-`void Decrypt(ReadOnlySpan<byte>, Span<byte>)`|Decrypt data
+`void Encrypt(ReadOnlySpan<byte>, Span<byte>)`|Encrypt a block
+`void Decrypt(ReadOnlySpan<byte>, Span<byte>)`|Decrypt a block
 `void Dispose()`|Releases the resources
