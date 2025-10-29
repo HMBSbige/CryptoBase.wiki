@@ -1,13 +1,11 @@
 ## Create
 ### AES
 ```cs
-IBlockCrypto ecb = AESUtils.CreateECB(ReadOnlySpan<byte> key);
-IBlockCrypto cbc = AESUtils.CreateCBC(ReadOnlySpan<byte> key, ReadOnlySpan<byte> iv);
+IBlockCrypto crypto = AesCrypto.CreateCore(key);
 ```
 ### SM4
 ```cs
-IBlockCrypto ecb = new SM4Crypto(ReadOnlySpan<byte> key); //ECB
-IBlockCrypto cbc = new CBCBlockMode(ecb, ReadOnlySpan<byte> iv); //CBC
+IBlockCrypto crypto = new SM4Crypto(key);
 ```
 
 ## Properties
