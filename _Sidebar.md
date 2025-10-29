@@ -14,4 +14,5 @@
 ## Symmetric crypto
 * **[Stream](Stream-crypto)**
 * **[Block](Block-crypto)**
+  * [IBlockModeOneShot](IBlockModeOneShot)
 * **[AEAD](AEAD-crypto)**
