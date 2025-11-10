@@ -14,6 +14,8 @@
 - `void Decrypt(in ReadOnlySpan<byte> iv, in ReadOnlySpan<byte> input, in Span<byte> output)`  
   Perform one-shot decryption using the supplied IV. The result is written into `output`. Callers must ensure `output` is large enough.
 
+- `void Dispose()`
+
 ## Usage notes
 1. Verify `BlockSize` and `iv` length match the implementation requirements before calling.
 2. Use `GetMaxByteCount` to estimate the required output buffer size to avoid overflows.
