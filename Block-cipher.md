@@ -1,18 +1,18 @@
 ## Create
 ### AES
 ```cs
-IBlockCrypto crypto = AesCrypto.CreateCore(key);
+IBlock16Cipher<AesCipher> cipher = AesCipher.Create(key);
 ```
 ### SM4
 ```cs
-IBlockCrypto crypto = new SM4Crypto(key);
+IBlock16Cipher<Sm4Cipher> cipher = Sm4Cipher.Create(key);
 ```
 
 ## Properties
 Property|Description
 -|-
 Name|Name of the crypto
-BlockSize|Block size of the crypto
+BlockSize|block size (bytes)
 
 ## Methods
 Method|Description
