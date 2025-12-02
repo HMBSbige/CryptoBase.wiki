@@ -1,9 +1,9 @@
 ## Create
 ### XTS
 ```cs
-using IBlockCrypto dataCrypto = AesCrypto.CreateCore(key1);
-using IBlockCrypto tweakCrypto = AesCrypto.CreateCore(key2);
-using IBlockModeOneShot aesxts = new XtsMode(dataCrypto, tweakCrypto, false);
+using AesCipher dataCrypto = AesCipher.Create(key1);
+using AesCipher tweakCrypto = AesCipher.Create(key2);
+using IBlockModeOneShot aesxts = new XtsMode<AesCipher>(dataCrypto, tweakCrypto, false);
 ```
 
 ### Convert data unit sequence number to IV
