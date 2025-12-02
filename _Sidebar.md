@@ -13,7 +13,7 @@
 
 ## Symmetric crypto
 * **[Stream](Stream-crypto)**
-* **[Block](Block-crypto)**
+* **[Block](Block-ciphers)**
   * [IBlockModeOneShot](IBlockModeOneShot)
     * [XTS](XTS)
 * **[AEAD](AEAD-crypto)**
